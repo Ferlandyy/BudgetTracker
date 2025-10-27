@@ -1,0 +1,86 @@
+ion-content {
+  --background: #dfe9f3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.login-logo {
+  width: 200px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #3b82f6;
+  margin-bottom: 20px;
+}
+
+.form-card {
+  width: 90%;
+  max-width: 380px;
+  background: #ffffff;
+  padding: 25px 20px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  margin: 0 auto;
+}
+
+/* Clean ion-item wrapper */
+ion-item {
+  --background: transparent;
+  --highlight-color-focused: transparent;
+  --inner-border-width: 0;
+  --border-color: transparent;
+  --highlight-height: 0;
+  margin-bottom: 15px;
+}
+
+/* Input field styling */
+ion-input {
+  --background: #ffffff;
+  --color: #000000;
+  --padding-start: 12px;
+  --padding-end: 12px;
+  --padding-top: 10px;
+  --padding-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 100%;
+  font-size: 15px;
+}
+
+/* Correctly target the inner input */
+ion-input::part(native) {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border-radius: 8px;
+}
+
+/* Labels */
+ion-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1e293b;
+  text-align: left;
+}
+
+/* Buttons */
+ion-button {
+  --border-radius: 10px;
+  font-weight: 600;
+  margin-top: 18px;
+  height: 44px;
+  --background: #3b82f6;
+  --color: #ffffff;
+}
+
+p {
+  text-align: center;
+  margin-top: 14px;
+  color: #1e293b;
+}

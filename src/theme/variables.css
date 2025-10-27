@@ -1,2 +1,95 @@
-/* For information on how to create your own theme, please see:
-http://ionicframework.com/docs/theming/ */
+:root {
+  --ion-color-primary: #3b82f6;
+  --ion-color-primary-rgb: 59, 130, 246;
+  --ion-background-color: #e8f0fe;
+  --ion-text-color: #000000;
+}
+
+/* page bg */
+ion-content { --background: #e8f0fe; }
+
+/* toolbar / buttons (if you use them elsewhere) */
+ion-toolbar { --background: #3b82f6; --color: #ffffff; }
+ion-button { --background: #3b82f6; --color: #ffffff; --border-radius: 6px; }
+
+/* CLEAN ION-ITEM: kill lines/borders entirely */
+ion-item,
+ion-item::part(native) {
+  --background: transparent;
+  --color: var(--ion-text-color);
+  --inner-border-width: 0;
+  --inner-padding-end: 0;
+  --padding-start: 0;
+  border: 0 !important;
+}
+
+/* white inputs with black text */
+ion-input input,
+ion-textarea textarea,
+ion-select select {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 8px !important;
+  padding: 10px !important;
+  font-size: 16px !important;
+  box-sizing: border-box;
+}
+ion-input input:focus,
+ion-textarea textarea:focus,
+ion-select select:focus {
+  outline: none !important;
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 2px rgba(59,130,246,.2);
+}
+
+ion-label { color: #000000; font-weight: 500; }
+
+/* card/form wrapper */
+.form-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.1);
+  padding: 28px;
+  max-width: 420px;
+  margin: 0 auto;
+}
+/* ===== FORCE TAB BAR STYLE OVERRIDE ===== */
+
+ion-tab-bar {
+  --background: #ffffff !important;
+  --color: #000000 !important;
+  --color-selected: #3b82f6 !important;
+  --border: 1px solid #e5e7eb !important;
+  height: 70px !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.05);
+}
+
+ion-tab-button {
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+ion-tab-button ion-icon {
+  font-size: 28px !important;
+  color: var(--color) !important;
+}
+
+ion-tab-button.tab-selected ion-icon {
+  color: var(--color-selected) !important;
+}
+
+ion-tab-button ion-label {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: var(--color) !important;
+  margin-top: 3px !important;
+}
+
+ion-tab-button.tab-selected ion-label {
+  color: var(--color-selected) !important;
+}
